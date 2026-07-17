@@ -1,0 +1,2 @@
+function renderHomeStats(){const el=document.querySelector('[data-home-stats]');if(!el)return;const s=window.DuduLearning.summary();const rate=s.attempts?Math.round(s.correct/s.attempts*100):0;el.innerHTML=`<span class="status-pill">🎯 已练习 <strong>${s.attempts}</strong> 题</span><span class="status-pill">⭐ 正确率 <strong>${s.attempts?rate+'%':'等待第一次冒险'}</strong></span><span class="status-pill">🏝️ 已开启 <strong>1</strong> 个模块</span>`}
+renderHomeStats();

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {"id":"tain","title":"TAIN 发音小冒险","category":["pronunciation","vocabulary","story"],"status":"active","path":"modules/tain/"},
+    {"id":"vocabulary","title":"单词实验室","category":["vocabulary"],"status":"reserved"},
+    {"id":"chunks","title":"词块积木站","category":["chunks"],"status":"reserved"},
+    {"id":"grammar","title":"语法轨道城","category":["grammar"],"status":"reserved"},
+    {"id":"stories","title":"故事森林","category":["story"],"status":"reserved"},
+    {"id":"report","title":"学习航海图","category":["analytics"],"status":"reserved"}
+  ]
+}
